@@ -1,4 +1,4 @@
-# Se7e
+# Se7e Terminal Menu
 
 Terminal menu for browsing sample users, classes and groups stored as JSON files, navigated with the arrow keys. It is an early command-line prototype with menu labels in Portuguese.
 
@@ -19,8 +19,8 @@ Terminal menu for browsing sample users, classes and groups stored as JSON files
 
 ### Installation
 ```bash
-git clone git@github.com:IgrPhillipe/se7e.git
-cd se7e
+git clone git@github.com:IgrPhillipe/se7e-terminal-menu.git
+cd se7e-terminal-menu
 ```
 No third-party packages are needed: `requirements.txt` only lists standard library modules.
 
